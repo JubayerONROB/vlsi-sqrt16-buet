@@ -1,0 +1,61 @@
+# =============================================================
+#  .gitignore — 16-bit Binary Square Rooter VLSI Project
+# =============================================================
+
+# ---- Simulation outputs -------------------------------------
+sim_out/
+*.vcd
+*.shm/
+*.trn
+*.dsn
+*.log
+*.bak
+xrun.history
+xrun.key
+ncsim.key
+simulate.log
+transcript
+
+# ---- Synthesis outputs --------------------------------------
+out/
+*.rpt
+*.v.bak
+*.db
+*.ddc
+*.pvl
+*.syn
+*.svf
+*.mr
+*.milkyway/
+alib-52/
+default.svf
+
+# ---- Innovus / Cadence P&R outputs --------------------------
+*.enc
+*.enc.dat/
+*.gds
+*.def
+*.lef.bak
+innovus.log*
+innovus.cmd*
+.cadence/
+fv/
+
+# ---- Tool workspace files -----------------------------------
+.simvision/
+*.dsn
+DVEfiles/
+csrc/
+simv
+simv.daidir/
+ucli.key
+vc_hdrs.h
+
+# ---- OS / editor --------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
