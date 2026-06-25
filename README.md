@@ -5,13 +5,13 @@
 **Department:** Electrical and Electronic Engineering  
 **Term:** July 2025, Level-4 Term-2 | Section G2, Group 08
 
-| Member | Student ID |
-|---|---|
-| MD Shahriar Mahmud Tasrif | 2006073 |
-| Md Rakibul Hossain Rocky | 2006101 |
-| Ahnaf Rashid Olee | 2006158 |
-| Md Nagib Mahfuz | 2006166 |
-| A.J.A. Jubayer Talukder | 2006081 |
+| Member | 
+|---|
+| MD Shahriar Mahmud Tasrif | 
+| Md Rakibul Hossain Rocky | 
+| Ahnaf Rashid Olee | 
+| Md Nagib Mahfuz |
+| A.J.A. Jubayer Talukder | 
 
 ---
 
